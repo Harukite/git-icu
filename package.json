@@ -1,0 +1,31 @@
+{
+  "name": "git-icu",
+  "version": "1.0.0",
+  "description": "A powerful Git repository statistics and analysis tool",
+  "main": "src/index.js",
+  "bin": {
+    "git-icu": "./bin/git-icu.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node bin/git-icu.js"
+  },
+  "keywords": [
+    "git",
+    "stats",
+    "analysis",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "asciichart": "^1.5.25",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "dayjs": "^1.11.10",
+    "ora": "^5.4.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
